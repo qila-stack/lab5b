@@ -1,0 +1,16 @@
+body{
+    font-family: Arial;
+    margin: 40px;
+}
+
+table{
+    border-collapse: collapse;
+}
+
+th{
+    background-color: #ffb6e2;
+}
+
+th, td{
+    padding: 10px;
+}
